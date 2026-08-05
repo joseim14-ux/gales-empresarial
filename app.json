@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Gales Empresarial",
+    "slug": "gales-empresarial",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#0F2244"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.gales.empresarial"
+    },
+    "android": {
+      "package": "com.gales.empresarial",
+      "adaptiveIcon": {
+        "backgroundColor": "#0F2244"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
